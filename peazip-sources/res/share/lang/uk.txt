@@ -3,49 +3,49 @@ Ukrainian - Українська
 10.7
 Переклад: Василь Мельник(VMenik, GIT = VMelnikV), Решетнюк В.В.(IxI_JOKER_IxI), Міщенко О.С., sasha[at]mishchenko.tk, Пилипчук О.П., pilipchukap[at]rambler[dot]ru, ViktorOn , Oleksandr (yupiter43@gmail.com)
 Останній раз ред.: Oleksandr (yupiter43@gmail.com)
-Останнє ред.: 19.10.2024
+Останнє ред.: 30.10.2024
 
 === PeaZip text group ===
 
-txt_10_7_errload: Cannot display image
-txt_10_7_errfile: File not found
-txt_10_7_first: First
-txt_10_7_fit: Fit to screen
-txt_10_7_fith: Fit to screen height
-txt_10_7_fitw: Fit to screen width
-txt_10_7_keep: Keep output files if extraction ends in error or is cancelled
-txt_10_7_next: Next
-txt_10_7_prev: Previous
-txt_10_7_pwh: Password from hash
-txt_10_7_images: View images
-txt_10_7_thumbnails: View thumbnails
-txt_10_6_virtual: Dynamic virtual mode
-txt_10_5_fr: (full report)
-txt_10_5_sectype: Ask confirmation for running following file types
-txt_10_5_checkmotw: Check Zone.Identifier (MoTW)
-txt_10_5_sectypewarning: Do you want to run this file?
-txt_10_5_pathlock: Items in this path of the archive cannot be edited
-txt_10_5_type_description_rar: RAR: proprietary archive format, high compression ratio, supported through external compressor
-txt_10_5_sh: Show hidden files and folders in the filesystem
-txt_10_5_ntfsalt: This format is able to store NTFS Alternate Data Stream, including Mark of The Web
-txt_10_4_moving: (Moving)
-txt_10_3_classic: Classic
-txt_10_3_ascii: It is recommended to use only ASCII characters in passwords for the current archive format (mixed case letters, numbers, and special characters).
-txt_10_3_minimal: Minimal
-txt_10_3_m: Modern
-txt_10_3_pm: Postmodern
-txt_10_3_aw: Workaround: check "Force typing password interactively" in the password prompt, or set Console mode for backend binaries.
-txt_10_2_savecopy: Save a copy
-txt_10_1_full: Full
-txt_10_1_kdfw: KDF work load
-txt_10_1_under: Underlined
-txt_10_0_exptrash: Explore Trash
-txt_10_0_ptarzst: Fastest compression, TAR.ZST
-txt_10_0_ptarxz: High compression, TAR.XZ
-txt_10_0_ptargz: Medium compression, TAR.GZ
-txt_10_0_comp: Pure compression formats only accept a single file as input. Archive conversion towards those formats will fail if the source contains multiple files or folders, which cannot be determined in advance.
-txt_10_0_save: Save
-txt_10_0_tp: Text preview
+txt_10_7_errload: Неможливо відобразити зображення
+txt_10_7_errfile: Файл не знайдено
+txt_10_7_first: Перший
+txt_10_7_fit: Підігнати до екрана
+txt_10_7_fith: Підігнати за висотою екрана
+txt_10_7_fitw: Підігнати за шириною екрана
+txt_10_7_keep: Зберігати вихідні файли, якщо розпакування завершується помилкою або скасовується
+txt_10_7_next: Далі
+txt_10_7_prev: Попередній
+txt_10_7_pwh: Пароль з гешу
+txt_10_7_images: Переглянути зображення
+txt_10_7_thumbnails: Переглянути мініатюри
+txt_10_6_virtual: Динамічний віртуальний режим
+txt_10_5_fr: (повний звіт)
+txt_10_5_sectype: Запитувати підтвердження для запуску таких типів файлів
+txt_10_5_checkmotw: Перевіряти Zone.Identifier (MoTW)
+txt_10_5_sectypewarning: Запустити цей файл?
+txt_10_5_pathlock: Елементи за цим шляхом в архіві не можна редагувати
+txt_10_5_type_description_rar: RAR: пропрієтарний формат архіву з високим ступенем стиснення; підтримується через зовнішній компресор
+txt_10_5_sh: Показувати приховані файли й папки у файловій системі
+txt_10_5_ntfsalt: Цей формат може зберігати альтернативні потоки даних NTFS (ADS), зокрема Mark of The Web
+txt_10_4_moving: (Переміщення)
+txt_10_3_classic: Класичний
+txt_10_3_ascii: Рекомендується використовувати лише символи ASCII у паролях для цього формату архіву (великі/малі літери, цифри та спеціальні символи).
+txt_10_3_minimal: Мінімальний
+txt_10_3_m: Сучасний
+txt_10_3_pm: Постмодерний
+txt_10_3_aw: Обхідний шлях: увімкніть «Примусово вводити пароль інтерактивно» у вікні введення пароля або встановіть режим Консолі для бекенд‑бінарних файлів.
+txt_10_2_savecopy: Зберегти копію
+txt_10_1_full: Повний
+txt_10_1_kdfw: Навантаження KDF
+txt_10_1_under: Підкреслений
+txt_10_0_exptrash: Переглянути Кошик
+txt_10_0_ptarzst: Найшвидше стиснення, TAR.ZST
+txt_10_0_ptarxz: Високе стиснення, TAR.XZ
+txt_10_0_ptargz: Середнє стиснення, TAR.GZ
+txt_10_0_comp: Чисті формати стиснення приймають лише один файл як вхід. Перетворення архіву до таких форматів завершиться невдачею, якщо джерело містить кілька файлів чи папок, що неможливо визначити заздалегідь.
+txt_10_0_save: Зберегти
+txt_10_0_tp: Попередній перегляд тексту
 txt_9_9_uac: Поточний користувач не може писати в цей вихідний шлях. Бажаєте запустити PeaZip з підвищенням UAC?
 TXT_9_9_kdf: KDF раунди
 txt_9_9_utc: Показувати мітки часу як UTC
